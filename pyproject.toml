@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["eimeks*"]
+
+[project]
+name = "eimeks"
+version = "0.0.0.1"
+dependencies = [
+  "flax",
+  "jax",
+  "numpy",
+  "pandas",
+  "scipy",
+  "opencv-python",
+  "tqdm",
+]
+authors = [
+  {name = "Nathaniel Nyema", email = "nnyema@caltech.edu"}
+]
+maintainers = [
+  {name = "Nathaniel Nyema", email = "nnyema@caltech.edu"},
+]
+description = "3d rigid body pose estimation from image coordinates"
+readme = "README.md"
