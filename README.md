@@ -334,4 +334,4 @@ If you use EiMEKS, please cite:
 
 ## License
 
-[license]
+EiMEKS is released under the [MIT License](LICENSE).

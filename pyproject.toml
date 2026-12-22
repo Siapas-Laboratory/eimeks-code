@@ -29,6 +29,8 @@ maintainers = [
 ]
 description = "3d rigid body pose estimation from image coordinates"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 
 [project.optional-dependencies]
 notebook = ["matplotlib", "ipykernel"]
