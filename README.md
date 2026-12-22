@@ -26,8 +26,8 @@ In the ensemble variants, detections are aggregated across networks (median by d
 ## Installation
 
 ```bash
-git clone https://github.com/Siapas-Laboratory/eimeks.git
-cd eimeks
+git clone https://github.com/Siapas-Laboratory/eimeks-code.git
+cd eimeks-code
 pip install -e .
 ```
 
@@ -299,7 +299,7 @@ Here `w` is the diagonal matrix of process-noise variances per unit time. The st
 - build a configuration as a dictionary or a YAML file, with the paper's settings for this dataset, and override fields by keyword;
 - run EiMEKS (`run_ens_imeks`), iMEKS (`run_imeks`) and iMEKS+Acc (`run_imeks_acc`), including how to pass accelerometer data;
 - plot the estimated trajectory and the position and attitude traces;
-- trade accuracy for speed by relaxing the convergence tolerance (`iter_tol=1e-4` versus the paper's `1e-6`) and compare the resulting estimates.
+- trade accuracy for speed by relaxing the convergence tolerance (`iter_tol=1e-3` versus the paper's `1e-6`) and compare the resulting estimates.
 
 The data for the segment are in [`data/rat-leds/`](data/rat-leds/), laid out as one folder per camera containing one DeepLabCut `.h5` file per network (`shuffle1.h5` … `shuffle5.h5`) and the frame timestamps (`timestamps.npy`), together with `calibration.toml`, `config.yaml` and the accelerometer samples (`acc.npz`, arrays `acc` and `ts`). This layout is only a convention of the example: the `run_*` functions take explicit file paths.
 
