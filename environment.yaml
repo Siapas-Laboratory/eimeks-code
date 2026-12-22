@@ -1,0 +1,10 @@
+name: eimeks
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ipykernel      # to run the example notebook
+  - matplotlib     # plotting in the example notebook
+  - pip:
+      - -e .       # eimeks and its dependencies (JAX, NumPy, SciPy, ...)

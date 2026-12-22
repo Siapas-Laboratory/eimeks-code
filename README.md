@@ -25,17 +25,29 @@ In the ensemble variants, detections are aggregated across networks (median by d
 
 ## Installation
 
+The simplest route is the conda environment file, which installs EiMEKS and everything needed to run the example notebook:
+
 ```bash
 git clone https://github.com/Siapas-Laboratory/eimeks-code.git
-cd eimeks-code
+cd eimeks
+conda env create -f environment.yml
+conda activate eimeks
+python -m ipykernel install --user --name eimeks --display-name "Python (eimeks)"
+```
+
+The last line registers the environment as a Jupyter kernel, so that the [example notebook](#example) can be run with it.
+
+Alternatively, install the package into an existing environment with pip:
+
+```bash
+git clone https://github.com/Siapas-Laboratory/eimeks-code.git
+cd eimeks
 pip install -e .
 ```
 
-Requirements: Python ≥ 3.10, JAX, Flax, NumPy, SciPy, pandas, OpenCV (`opencv-python`) and PyYAML. The optional DataJoint pipeline also requires `datajoint`.
+Requirements: Python ≥ 3.10, JAX, Flax, NumPy, SciPy, pandas, OpenCV (`opencv-python`) and PyYAML. The example notebook also needs `matplotlib` and `ipykernel`, which `environment.yml` includes. The optional DataJoint pipeline also requires `datajoint`.
 
-The example notebook also needs `matplotlib`.
-
-JAX runs on CPU by default. For GPU support, install the JAX build for your CUDA version following the [JAX installation guide](https://docs.jax.dev/en/latest/installation.html).
+JAX runs on CPU by default. For GPU support, install the JAX build for your CUDA version following the [JAX installation guide](https://docs.jax.dev/en/latest/installation.html), after creating the environment.
 
 ## Quick start
 
